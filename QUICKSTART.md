@@ -1,8 +1,44 @@
 # D&D Tabletop RPG - Quick Start Guide
 
-## 🚀 Start Here
+## ☁️ START HERE: GitHub Codespaces (Recommended) - 2 min setup!
 
-### Option 1: Using Docker Compose (Recommended)
+### Step 1: Open in Codespaces
+```
+1. Go to: https://github.com/LucasSalu/dnd-tabletop
+2. Click: "Code" button
+3. Click: "Codespaces" tab
+4. Click: "Create codespace on main"
+5. Wait for setup (~3 minutes)
+```
+
+### Step 2: Run Everything
+```bash
+# Terminal automatically opens in /workspace
+
+# Frontend is already running on http://localhost:5173
+# Backend starts automatically
+# Database is ready
+
+# Check services:
+# Frontend: http://localhost:5173
+# Backend API: http://localhost:8080/api
+# Database: localhost:5432
+```
+
+### Step 3: Start Coding
+```bash
+# Frontend is auto-reloading
+# Edit src files and see changes instantly
+
+# Backend needs manual restart
+# Terminal 1: npm run dev (frontend)
+# Terminal 2: cd backend && mvn spring-boot:run
+```
+
+---
+
+## 🐳 Option 2: Docker Compose (Local)
+
 ```bash
 # Clone and enter directory
 cd dnd-tabletop
@@ -19,9 +55,11 @@ docker-compose up --build
 # - Database: localhost:5432
 ```
 
-### Option 2: Local Development
+---
 
-#### Backend Setup
+## 💻 Option 3: Local Development
+
+### Backend Setup
 ```bash
 # Install Java 21
 # https://adoptium.net/
@@ -36,9 +74,9 @@ mvn clean install
 mvn spring-boot:run
 ```
 
-#### Frontend Setup
+### Frontend Setup
 ```bash
-# Install Node.js 21
+# Install Node.js 22+
 # https://nodejs.org/
 
 # Navigate to frontend
@@ -51,7 +89,7 @@ npm install
 npm run dev
 ```
 
-#### Database Setup
+### Database Setup
 ```bash
 # Install PostgreSQL 16
 # https://www.postgresql.org/download/
